@@ -1,2 +1,2 @@
 # docs
-Just random tips and tricks
+Just random tips and tricks.
